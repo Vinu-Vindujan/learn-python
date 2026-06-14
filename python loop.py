@@ -1,7 +1,7 @@
 start = int(input('enter the starting number:'))
-stop = int(input('ente the final number:'))
+stop = int(input('enter the final number:'))
 
-for i in range(start+1,stop+2):
+for i in range(stop+1,start,-1):
     for r in range(start,i):
-        print(r,end = '')
+        print(r,end = ' ')
     print()
